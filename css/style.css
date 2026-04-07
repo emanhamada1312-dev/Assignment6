@@ -1,0 +1,690 @@
+
+
+* {
+    /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+    font-family: "Chakra Petch", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none !important;
+    list-style: none;
+    
+}
+*::selection{
+    color:#222;
+    background-color: #CBFE1C;
+}
+.container{
+ max-width: 1250px !important;
+}
+
+nav{
+    box-shadow: 0 0 0 1px  #1E2939 !important;
+}
+ .logo i , .logo h1 ,.logo h3 {
+color: #CBFE1C;
+
+}
+nav .logo h1  ,.main-section .container .data .butns button{
+      font-family: "Chakra Petch", sans-serif;
+
+}
+nav ul li a{
+    color: #e9e9e9;
+    font-size: 17px;
+    text-transform: capitalize;
+    transition: .5s;
+}
+
+nav .actions .icons i:hover ,nav .bars:hover{
+    color: #CBFE1C;
+}
+nav .actions .icons i{
+    color: #e9e9e9;
+    transition: .5s;
+    font-size: 18px;
+}
+ button.btn{
+    background-color: #CBFE1C;
+    position: relative;
+    overflow: hidden;
+}
+button.btn:hover{
+    background-color:#A4CE1A ;
+    
+}
+
+ button span.animated {
+    width: 20px;
+    height: 100%;
+    background-color: #fff;
+    filter: blur(10px);
+    position: absolute;
+    top: 0;
+    left:-40%;
+    transition: .5s;
+}
+nav button span.animated{
+    width: 30% !important;
+    
+}
+button.btn:hover span {
+   left: 120%;
+}
+nav .bars{
+    transition: .5s;
+}
+nav .bars:hover{
+    color: #CBFE1C !important;
+}
+
+.nav-link{
+    color: #fff;
+    transition: .5s;
+}
+.nav-link:hover{
+  color: #CBFE1C;
+}
+.nav-link.home{
+    color: #CBFE1C !important;
+}
+/* ----------------------- */
+.main-section{
+    padding-top: 140px ;
+    background-image: url(../images/imgi_77_hero-bg-H6PoyNYD.jpg);
+    min-height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+h2{
+ font-family:"Days One";
+}
+.data h2 ,.data h2 span{
+   font-size: 45px;
+ 
+  
+}
+.data h2 span {
+    color: #CBFE1C;
+    font-family: "Days One";
+}
+.data p{
+    color: #C0C3CA;
+    font-size: 16px; 
+}
+
+.data .butns button:nth-child(2){
+   border: #CBFE1C 2px solid ;
+   color: #CBFE1C;
+}
+.data .butns button:nth-child(2):hover{
+    color: #fff;
+    background-color: #A4CE1A !important;
+}
+.main-section .img {
+    border-radius: 20px;
+     border: 4px solid transparent ; 
+            background: linear-gradient(to right, #CBFE1C, #57e669) border-box; 
+padding: 1px;
+}
+
+.main-section .img img{
+     border-radius: 20px;
+}
+
+.active-player {
+    bottom: -5%;
+    left: -2%;
+    background-color: #0B0E13;
+}
+.active-player p{
+    font-size: 13px;
+}
+.active-player .icon i{
+    color: #CBFE1C !important;
+}
+
+
+/* our-game */
+
+.our-games{
+    padding: 100px 0;
+    background-color: #0B0E13;
+}
+ .title{
+  text-align: center;
+  padding: 20px 0;
+}
+.title  h2{
+    font-size: 48px;
+}
+ .title p {
+    color: #CBFE1C;
+    position: relative;
+}
+ .title p::after{
+    content: "";
+    width:60px ;
+    height: 2px;
+    background:linear-gradient(to right ,#000 ,#CBFE1C);
+    position: absolute;
+    left: 30%;
+    
+    bottom: 50%;
+    
+}
+ .title p::before{
+    content: "";
+    width:60px ;
+    height: 2px;
+    background:linear-gradient(to left ,#000 ,#CBFE1C);
+    position: absolute;
+   right: 25%;
+    
+    bottom: 50%;
+    
+}
+
+.game .inner{
+    overflow: hidden;
+    border-radius: 15px;
+}
+  .game .inner img {
+    
+   
+    border-radius: 13px !important;
+    transition: .5s ease;
+    height: 300px;
+}
+
+.game .inner .layer{
+    border: 2px solid #CBFE1C;
+    border-radius: 15px;
+    background: linear-gradient(to top,
+    
+    
+  rgba(203, 254, 28, 0.5) 15%,
+  transparent 40%
+  
+);
+transition: .5s;
+display: none !important;
+}
+.game .inner:hover img {
+    transform: scale(1.2);
+}
+.game .inner:hover .layer{
+    display: flex !important;
+}
+.game .inner .layer .actions span {
+   font-size: 12px;
+   background-color:#28451B ;
+color: #fff;
+padding: 7px;
+border-radius: 50px;
+    
+}
+.game .inner .layer .actions span i{
+    color: #CBFE1C;
+    margin:0 4px;
+    font-size: 13px;
+}
+
+
+
+.carousel-control-prev{
+    position:absolute;
+   left: 30%;
+   top: 75%;
+}
+.carousel-control-next{
+    position: absolute;
+    top: 75%;
+    right: 48%;
+}
+.carousel-control-next i,.carousel-control-prev i{
+    border: 2px solid #777;
+    padding:10px 13px ;
+    font-size: 25px !important;
+    border-radius: 50%;
+    transition: .5s;
+}
+.carousel-control-prev i:hover {
+  border-color: #CBFE1C;
+}
+.carousel-control-next i:hover{
+    border-color: #CBFE1C ;
+}
+.carousel-inner {
+    padding-bottom:100px !important ;
+}
+.our-games button.btn{
+    background-color: transparent;
+    border: 2px solid #CBFE1C;
+    color: #CBFE1C;
+    font-size: 18px;
+    transition: .5s;
+    display: block;
+    
+    position:relative;
+    left: 50%;
+    bottom: 85px
+   
+}
+.our-games button.btn:hover{
+    background-color: #CBFE1C;
+    color: #222;
+}
+
+
+
+
+/* type-game */
+.type-game{
+    background-color: #0B0E13;
+    padding: 50px 0;
+}
+.title h3,.title h3 span  {
+    font-size: 47px;
+    font-weight: 700;
+}
+.title h3 span {
+    color: #CBFE1C;
+}
+
+
+.type {
+    border: 1px solid #1E2939;
+    background-color: #1A1A1A;
+    padding: 60px 40px;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    transition:all .3s;
+}
+.type:hover i{
+    background-color: #CBFE1C;
+}
+.type:hover .tringle-bottom{
+bottom: 10px;
+  right:5px ;
+}
+.type:hover .tringle-top{
+top: 10px;
+ left:5px ;
+}
+.type .icon i{
+    color: #CBFE1C;
+   padding: 20px;
+   font-size: 25px !important;
+    background-color: #1E2939;
+    border-radius: 10px;
+    margin: 10px 0;
+    transition:all .3s;
+    
+}
+.tringle{
+    width: 0;
+    height: 0;
+     border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  position: absolute;
+  transition:all .3s;
+ 
+}
+.tringle-bottom{
+    border-top: 20px solid #CBFE1C;
+
+  transform: rotate(-45deg);
+   bottom: -15px;
+   right: -28px;
+}
+.tringle-top{
+    width: 0;
+    height: 0;
+     border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 20px solid #CBFE1C;
+  transform: rotate(-45deg);
+  position: absolute;
+  top: 10px;
+  left: 5px;
+   top: -15px;
+   left: -28px;
+}
+.type:hover{
+    border: 2px solid #CBFE1C;
+}
+
+.type:hover i{
+    background-color: #CBFE1C;
+    color: black;
+}
+.type .caption h3 ,.type .caption h3 span{
+     font-family:"Days One";
+     font-size: 20px;
+}
+
+.type-img img{
+    border-radius: 12px;
+}
+
+
+
+/* line */
+
+.line {
+    margin-bottom: 30px ;
+    width: 50%;
+    margin:30PX auto;
+    height: 2px;
+    background: radial-gradient(circle at right, #000, #CBFE1C 80%, #000 );
+  box-shadow: 0 0 15px 0 #CBFE1C;    
+}
+.images{
+    /* margin: 100px 0; */
+    padding:100px 30px ;
+    margin: 0 30px !important;
+    overflow: hidden;
+   position: relative;
+}
+.images span {
+    width:100px!important;
+    
+}
+.images span img{
+    border-radius: 10px;
+    width: 100%;
+    
+} 
+.images .bar-2{
+    width: max-content;
+    animation:scroll 20s linear infinite ;
+}
+@keyframes scroll {
+    100%{
+        transform: translateX(0);
+    }
+    0%{
+        transform: translateX(-50%);
+    }
+}
+
+.images .bar-1{
+animation: mov 20s linear infinite  ;
+width: max-content;
+
+}
+@keyframes mov {
+    0%{
+        transform: translateX(0);
+       opacity: 1;
+    }
+   
+    100%{
+          
+        transform: translate(-50%);
+    }
+    
+}
+
+.glow{
+    width:80%;
+    
+    height: 150px;
+    border-radius: 50%;
+    color: #CBFE1C;
+    filter: blur(70px);
+    background-image: radial-gradient(#CBFE1C,#CBFE1C ,#CBFE1C);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
+
+
+/* our team */
+/* .our-team .title::after{
+    left: 0%;
+} */
+.our-team{
+    background-color: #0B0E13;
+    padding-bottom: 100px;
+}
+.teams{
+    padding-top: 50px;
+}
+.person1{
+    background-image: url(../images/imgi_23_avatar-1-Bk0fx3lX.png);
+  
+    
+   
+}
+.person2{
+    background-image: url(../images/imgi_24_avatar-2-DSM5R69_.png);
+}
+.person3{
+    background-image: url(../images/imgi_25_avatar-3-CISh2V2J.png);
+}
+.person4{
+    background-image: url(../images/imgi_26_avatar-4-BCbP093U.png);
+}
+.person5{
+    background-image: url(../images/imgi_27_avatar-5-CKJm2Bjf.png);
+}
+.person6{
+    background-image: url(../images/imgi_28_avatar-6-BC4VdJS3.png);
+}
+.person7{
+    background-image: url(../images/imgi_29_avatar-7-B1LKlfbK.png);
+}
+.person8{
+    background-image: url(../images/imgi_30_avatar-8-DlHfYIx6.png);
+}
+.person{
+      background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding: 100px 20px ;
+    overflow: hidden;
+     position: relative;
+  border-radius: 10px;
+ 
+}
+.person4,.person6{
+padding: 117px 20px ;
+}
+.person .information{
+  transform: translatey(80px);
+
+}
+.person h3 ,.person h4{
+ font-family:"Days One";
+ font-size: 22px;
+}
+.person h6{
+    color: #CBFE1C;
+}
+.person span{
+    font-size: 14px ;
+  
+}
+.person h5{
+    position: absolute;
+    right: -30px;
+    bottom: 30px;
+    
+    color: #CBFE1C;
+    transform: rotate(90deg);
+}
+.person .layer {
+background-color: rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: translateY(0%);
+   transition: .5s;
+backdrop-filter: grayscale(100%);
+
+}
+.person:hover .layer{
+  transform: translateY(-100%);
+}
+
+
+
+
+
+/* contact  */
+.contact{
+    background-color: #0E131E;
+    padding: 100px 0;
+}
+.contact .title span{
+    font-size: 18px;
+}
+.steps .step{
+    background-color: #1E2939;
+    border-radius: 13px;
+    padding: 35px 20px;
+    margin-bottom: 30px ;
+
+}
+
+.steps .step i{
+    font-size: 25px;
+    border-radius: 50%;
+    padding: 20px ;
+    background-color: #CBFE1C;
+
+}
+.location i{
+    padding: 20px 22px !important;
+}
+.steps .step h3{
+    color: #fff;
+    font-size: 25px;
+    font-family: "Days One";
+}
+.steps .step p{
+    color: #ada9a9;
+}
+
+
+
+.our-community{
+    background: linear-gradient(to right, #CBFE1C, #58b264);
+   padding: 30px;
+   border-radius: 13px;
+}
+.our-community h3{
+    color: #000;
+    font-family: "Days One";
+    font-weight: 600;
+    font-size: 25px;
+    margin: 10px 0;
+}
+.our-community p{
+    color: #333;
+    margin: 15px 0;
+}
+
+.our-community .icons i{
+    color: #CBFE1C;
+    background-color: #0B0E13;
+    padding: 15px;
+    border-radius: 50%;
+    
+}
+
+
+
+
+/* form */
+.content-form{
+    padding: 30px ;
+    background-color: #1E2939;
+    border-radius: 13px;
+}
+.content-form h3{
+    font-family: "Days One";
+    text-shadow: 0 0 3px #fff;
+}
+form label{
+    /* font-size: 18px ; */
+    font-weight: 600;
+    color: #a09a9a;
+    margin: 6px 0;
+}
+form input, form select ,form textarea{
+    border: none;
+    outline: none;
+   background-color: #364153;
+  
+   border: 1px solid #596880;
+   padding:10px ;
+
+   border-radius: 7px;
+}
+form input:focus , form select:focus ,form textarea:focus , form #check:focus{
+    border: 2px solid #CBFE1C;
+    box-shadow: none;
+}
+form .name .f-name ,form .name .l-name {
+    width: 100%;
+   
+}
+form .mail  {
+    width: 100% !important;
+}
+form #check{
+   border-radius: 0 !important;
+    margin-right: 10px;
+    box-shadow: 0 0 0 1px #e9e9e9;
+}
+
+
+.footer h4{
+    color: #CBFE1C;
+    font-size: 25px;
+    font-weight: bold;
+}
+.footer{
+    margin-top: 30px;
+border-top: 1px solid #9e9c9c !important;
+}
+
+
+/* footer */
+footer{
+    background-color: #000;
+}
+footer  p{
+   font-size: 18px; 
+}
+footer ul{
+padding:15px 0;
+}
+footer ul li {
+    margin: 10px 0;
+   
+}
+footer h3{
+    font-family: "Days One";
+    font-size: 25px;
+    color: #fff;
+}
+footer li{
+    transition: .5s;
+}
+footer .icons i{
+    transition: .5s;
+}
+footer .icons i:hover ,footer li:hover{
+    color: #CBFE1C;
+}

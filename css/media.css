@@ -1,0 +1,229 @@
+@media screen and (max-width:576px) {
+    nav .container ul ,nav .container .actions {
+     display: none !important;   
+
+    }
+    .container{
+        width: 100%;
+        padding:0 10px;
+    }
+    nav .bars{
+        display: inline-block !important;
+    }
+    .main-section .container .row .data{
+        text-align: center;
+    }
+    
+     .main-section .img {
+       margin-top: 20px;
+     }
+    .data .butns {
+        flex-direction: column;
+    }
+  
+     .title p::after{
+    
+    width: 30px;
+    position: absolute;
+    left: 30%;
+    
+    bottom: 50%;
+    
+}
+ .title p::before{ 
+    width:30px ;
+    right: 30%;
+    bottom: 50%;
+    
+}
+ .title h2{
+font-size: 30px;
+}
+ .title p{
+    font-size: 13px;
+}
+.our-games button.btn{
+   position: static;
+    width: 100%;
+    padding: 7px !important;
+}
+.carousel-control-next{
+  
+    right: 40%;
+}
+.type{
+    padding: 30px !important;
+}
+.type .icons i{
+    padding: 10px !important;
+    font-size: 10px !important;
+}
+}
+@media screen and (min-width:577px) {
+
+.carousel-control-prev{
+    
+   left: 25%;
+  
+}
+
+.title p::before{
+    right: 30%;
+}
+
+.type-game .title p{
+    font-size: 12px;
+}
+
+.type{
+    padding:70px 25px !important;
+}
+
+
+}
+
+
+
+
+@media screen and (min-width:768px)  {
+    
+    .main-section .container .row .data h2 ,.main-section .container .row .data h2 span{
+        font-size: 50px;
+       
+    
+    }
+   .main-section .data h2{
+        font-size: 60px !important;
+    }
+         .title p::after{
+    
+    
+    position: absolute;
+    left: 35%;
+    
+    bottom: 50%;
+    
+}
+ .title p::before{ 
+    
+    right: 35%;
+    bottom: 50%;
+    
+}
+  .title p::before{ 
+    
+  right: 40%;
+    bottom: 50%;
+ }
+   .title p::after{
+left: 40%;
+
+}
+
+/*
+
+    
+} */
+.carousel-control-prev{
+    
+   left: 30%;
+  
+}
+}
+
+
+@media screen and (min-width:992px){
+ .title p::after{
+ 
+    position: absolute;
+    left: 40%;
+    
+    bottom: 50%;
+    
+}
+ .title p::before{ 
+   
+    right: 40%;
+    bottom: 50%;
+    
+}
+.type{
+     padding: 35px 40px !important;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width:1154px){
+.type{
+ padding: 60px 40px !important;
+
+}
+} 
+
+
+
+
+
+
+
+ /* .main-section{
+    padding: 100px 0;
+ }
+ .main-section .container .row .data h2 , .main-section .container .row .data h2 span{
+    font-size: 30px;
+ }
+  .main-section .container .row .data button{
+    padding: 10px  !important ;
+    font-size: 14px;
+  }
+ .main-section .container .row .data p{
+    /* padding: 10px  !important ; */
+    /* font-size: 13px;
+  }
+} */ 
+/*  */
+    
+/* } */
+
+
+/* 
+.main-section{
+    padding-top: 90px;
+}
+
+     .main-section .container  .data .butns button:nth-child(1),.main-section .container .row .data .butns button:nth-child(2){
+        width: 100%;
+    }
+    .main-section .container  .data {
+        text-align: center;
+    }
+    .main-section .container .data h2{
+        font-size:25px;
+    }
+     .main-section .container  .data p{
+        font-size: 13px;
+    } 
+
+}
+@media (min-width: 768px){
+    .main-section .container .image img{
+        max-height: 400px;
+    }
+} */
